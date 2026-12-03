@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmed Ben Hamda · Portfolio</title>
+<meta name="description" content="Ahmed Ben Hamda, développeur web et mobile freelance : sites WordPress sur mesure et expériences web en 3D avec React et Three.js.">
+<meta property="og:title" content="Ahmed Ben Hamda · Portfolio">
+<meta property="og:description" content="Sites WordPress sur mesure et expériences web en 3D. Trois projets à découvrir, dont une démo 3D en ligne.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/velmora-hero.webp">
+<meta name="theme-color" content="#eef0f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#projets">Aller aux projets</a>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="brand" href="#" aria-label="Accueil">
+      <span class="brand__mark" aria-hidden="true">AB</span>
+      <span class="brand__name">Ahmed Ben Hamda</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#services">Services</a>
+      <a href="#methode">Méthode</a>
+      <a class="nav__cta" href="#contact">Me contacter</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Disponible pour de nouveaux projets</p>
+        <h1 class="hero__title">Des sites qui donnent envie d’acheter, <em>de réserver, de revenir.</em></h1>
+        <p class="hero__lead">Je suis développeur web et mobile freelance. Je conçois des sites WordPress sur mesure, faciles à gérer au quotidien, et des expériences web en 3D qui font la différence dès la première seconde.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projets">Voir les projets</a>
+          <a class="btn btn--ghost" href="projets/velmora/" target="_blank" rel="noopener">Tester la démo 3D <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside class="index" aria-label="Index des projets">
+        <p class="index__label mono">Index des projets</p>
+        <ol class="index__list">
+          <li><a href="#velmora" style="--c: var(--c-velmora)">
+            <span class="index__name">Velmora Motor House</span>
+            <span class="index__meta mono">React · Three.js · GSAP</span>
+            <span class="index__type">Site 3D</span></a></li>
+          <li><a href="#maison-lune" style="--c: var(--c-lune)">
+            <span class="index__name">Maison Lune</span>
+            <span class="index__meta mono">WordPress · thème sur mesure</span>
+            <span class="index__type">Site vitrine</span></a></li>
+          <li><a href="#freelance-pro" style="--c: var(--c-fp)">
+            <span class="index__name">Freelance Pro</span>
+            <span class="index__meta mono">WordPress · PHP · Customizer</span>
+            <span class="index__type">Thème portfolio</span></a></li>
+        </ol>
+        <dl class="index__facts">
+          <div><dt class="mono">Projets</dt><dd>3 sites</dd></div>
+          <div><dt class="mono">Thèmes WordPress</dt><dd>2, codés à la main</dd></div>
+          <div><dt class="mono">Démo en ligne</dt><dd>1, en 3D temps réel</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projets" class="projects" aria-labelledby="projets-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow mono">Projets</p>
+        <h2 id="projets-title">Trois sites, trois univers</h2>
+        <p class="section-head__lead">Chaque projet part d’un client et d’un objectif précis. Les marques présentées sont fictives : ce sont des projets de démonstration, construits comme de vraies commandes.</p>
+      </div>
+
+      <!-- Velmora -->
+      <article id="velmora" class="case" style="--c: var(--c-velmora); --c-ink: var(--c-velmora-ink)">
+        <header class="case__head">
+          <p class="case__tag mono">Site 3D · Concession automobile</p>
+          <h3 class="case__title">Velmora Motor House</h3>
+          <p class="case__pitch">Un showroom automobile en ligne où chaque voiture se découvre en 3D : on la fait tourner, on change sa peinture et ses jantes, puis on calcule son financement et on réserve un essai.</p>
+        </header>
+
+        <div class="case__media">
+          <button class="shot shot--desktop" type="button" data-gallery="velmora" data-index="0" aria-label="Agrandir : page d’accueil de Velmora">
+            <span class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">velmora · accueil</span></span>
+            <img src="assets/img/velmora-hero.webp" width="1440" height="900" alt="Page d’accueil de Velmora : une coupé rouge en 3D sur fond sombre, à côté du titre « Drive the extraordinary »" loading="lazy">
+          </button>
+          <button class="shot shot--phone" type="button" data-gallery="velmora" data-index="2" aria-label="Agrandir : version mobile de Velmora">
+            <img src="assets/img/velmora-mobile.webp" width="390" height="844" alt="Version mobile de Velmora" loading="lazy">
+          </button>
+        </div>
+
+        <div class="case__body">
+          <dl class="spec">
+            <div><dt class="mono">Rôle</dt><dd>Conception, design et développement front-end</dd></div>
+            <div><dt class="mono">Stack</dt><dd>React 19, Three.js (React Three Fiber, drei), GSAP ScrollTrigger, Vite</dd></div>
+            <div><dt class="mono">Contenu</dt><dd>12 véhicules, 8 peintures, 3 finitions de jantes</dd></div>
+            <div><dt class="mono">Poids 3D</dt><dd>Aucun modèle téléchargé : la voiture est construite en code</dd></div>
+          </dl>
+          <ul class="points">
+            <li>Configurateur 3D : peinture brillante ou mate, jantes, transition de couleur fluide</li>
+            <li>Caméra qui suit le défilement de la page pour raconter le design de la voiture</li>
+            <li>Showroom filtrable (carrosserie, énergie, prix, année) et calculateur de mensualités</li>
+            <li>Rapide sur mobile : qualité 3D adaptée à l’appareil, rendu coupé hors écran, version sans animation pour qui la désactive</li>
+          </ul>
+          <div class="case__actions">
+            <a class="btn btn--case" href="projets/velmora/" target="_blank" rel="noopener">Ouvrir la démo 3D <span aria-hidden="true">↗</span></a>
+            <button class="btn btn--ghost" type="button" data-gallery="velmora" data-index="1">Voir les captures</button>
+          </div>
+          <p class="case__note">Site en anglais. Faites glisser la voiture pour la faire tourner.</p>
+        </div>
+      </article>
+
+      <!-- Maison Lune -->
+      <article id="maison-lune" class="case case--flip" style="--c: var(--c-lune); --c-ink: var(--c-lune-ink)">
+        <header class="case__head">
+          <p class="case__tag mono">WordPress · Marque de vêtements</p>
+          <h3 class="case__title">Maison Lune</h3>
+          <p class="case__pitch">Le site vitrine d’une boutique de prêt-à-porter : collections Femme, Homme et Accessoires, catalogue filtrable, fiches produit détaillées et réservation en boutique. La gérante met tout à jour seule, sans toucher au code.</p>
+        </header>
+
+        <div class="case__media">
+          <button class="shot shot--desktop" type="button" data-gallery="lune" data-index="0" aria-label="Agrandir : page d’accueil de Maison Lune">
+            <span class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">maison lune · accueil</span></span>
+            <img src="assets/img/lune-home.webp" width="1440" height="900" alt="Page d’accueil de Maison Lune : titre « L’élégance, simplement. » et illustrations d’un manteau camel et d’une robe verte dans des arches" loading="lazy">
+          </button>
+          <button class="shot shot--phone" type="button" data-gallery="lune" data-index="2" aria-label="Agrandir : version mobile de Maison Lune">
+            <img src="assets/img/lune-mobile.webp" width="390" height="844" alt="Version mobile de Maison Lune" loading="lazy">
+          </button>
+        </div>
+
+        <div class="case__body">
+          <dl class="spec">
+            <div><dt class="mono">Rôle</dt><dd>Thème WordPress sur mesure, de la maquette à la mise en ligne</dd></div>
+            <div><dt class="mono">Stack</dt><dd>WordPress, PHP, CSS, JavaScript, données structurées schema.org</dd></div>
+            <div><dt class="mono">Catalogue</dt><dd>3 collections, prix en dinars, promos, tailles XS à XL, coloris</dd></div>
+            <div><dt class="mono">Gestion</dt><dd>Produits, horaires, adresse et réseaux modifiables depuis l’administration</dd></div>
+          </dl>
+          <ul class="points">
+            <li>Type de contenu « Produit » dédié : prix, ancien prix, étiquette, matière, tailles, coloris, entretien</li>
+            <li>Catalogue filtrable par collection et fiches produit avec choix de la couleur</li>
+            <li>Formulaire de contact et inscription à la newsletter, messages rangés dans l’administration</li>
+            <li>Pages légales prêtes et référencement local soigné</li>
+          </ul>
+          <div class="case__actions">
+            <button class="btn btn--case" type="button" data-gallery="lune" data-index="0">Voir les captures</button>
+            <a class="btn btn--ghost" href="#contact">Démo sur demande</a>
+          </div>
+          <p class="case__note">Site WordPress hébergé en local : je le présente en visio ou via un lien temporaire.</p>
+        </div>
+      </article>
+
+      <!-- Freelance Pro -->
+      <article id="freelance-pro" class="case" style="--c: var(--c-fp); --c-ink: var(--c-fp-ink)">
+        <header class="case__head">
+          <p class="case__tag mono">WordPress · Thème portfolio</p>
+          <h3 class="case__title">Freelance Pro</h3>
+          <p class="case__pitch">Un thème WordPress pour développeurs indépendants : présentation, services, études de cas, méthode de travail, FAQ et formulaire de devis. C’est la base de mon propre site WordPress.</p>
+        </header>
+
+        <div class="case__media">
+          <button class="shot shot--desktop" type="button" data-gallery="fp" data-index="0" aria-label="Agrandir : page d’accueil de Freelance Pro">
+            <span class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">freelance pro · accueil</span></span>
+            <img src="assets/img/fp-home.webp" width="1440" height="900" alt="Page d’accueil du thème Freelance Pro : fond sombre, titre « I build fast, reliable apps » et fenêtre de code" loading="lazy">
+          </button>
+          <button class="shot shot--phone" type="button" data-gallery="fp" data-index="2" aria-label="Agrandir : version mobile de Freelance Pro">
+            <img src="assets/img/fp-mobile.webp" width="390" height="844" alt="Version mobile de Freelance Pro" loading="lazy">
+          </button>
+        </div>
+
+        <div class="case__body">
+          <dl class="spec">
+            <div><dt class="mono">Rôle</dt><dd>Design et développement du thème complet</dd></div>
+            <div><dt class="mono">Stack</dt><dd>WordPress, PHP, Customizer, CSS, JavaScript</dd></div>
+            <div><dt class="mono">Sections</dt><dd>Services, projets, méthode, à propos, journal, FAQ, contact</dd></div>
+            <div><dt class="mono">Projets</dt><dd>Type de contenu dédié avec client, rôle, année, stack et liens</dd></div>
+          </dl>
+          <ul class="points">
+            <li>Profil, accroche, réseaux et lien vers le CV modifiables dans le Customizer</li>
+            <li>Études de cas filtrables : application mobile, web, WordPress</li>
+            <li>Formulaire de devis protégé, messages enregistrés et envoyés par e-mail</li>
+            <li>Données structurées pour Google et chargement rapide sans constructeur de page</li>
+          </ul>
+          <div class="case__actions">
+            <button class="btn btn--case" type="button" data-gallery="fp" data-index="0">Voir les captures</button>
+            <a class="btn btn--ghost" href="#contact">Démo sur demande</a>
+          </div>
+          <p class="case__note">Il y présente aussi mes applications Android UniNest et MiniShop Manager.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow mono">Services</p>
+        <h2 id="services-title">Ce que je peux faire pour vous</h2>
+      </div>
+      <div class="offers">
+        <article class="offer">
+          <h3>Site vitrine WordPress</h3>
+          <p>Un thème conçu pour votre activité, pas un modèle acheté. Vous modifiez textes, produits et horaires vous-même depuis l’administration.</p>
+          <p class="offer__fit mono">Commerces, artisans, restaurants, indépendants</p>
+        </article>
+        <article class="offer">
+          <h3>Expérience web en 3D</h3>
+          <p>Un produit que l’on peut faire tourner, configurer et animer au défilement. Pensé pour rester fluide sur téléphone.</p>
+          <p class="offer__fit mono">Lancements produit, automobile, immobilier, design</p>
+        </article>
+        <article class="offer">
+          <h3>Application Android</h3>
+          <p>Une application native en Kotlin, de la maquette à la publication, avec une interface Material Design claire.</p>
+          <p class="offer__fit mono">Gestion de boutique, réservation, outils internes</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="methode" class="process" aria-labelledby="methode-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow mono">Méthode</p>
+        <h2 id="methode-title">Comment se passe un projet</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__n mono">1</span><h3>Échange</h3><p>On parle de vos objectifs, de vos clients et de votre budget. Je vous envoie un devis clair sous 48 heures.</p></li>
+        <li><span class="steps__n mono">2</span><h3>Maquette</h3><p>Je vous montre le design des pages clés. On ajuste ensemble avant d’écrire la moindre ligne de code.</p></li>
+        <li><span class="steps__n mono">3</span><h3>Développement</h3><p>Je construis le site et vous suivez l’avancement sur une version de test, mise à jour chaque semaine.</p></li>
+        <li><span class="steps__n mono">4</span><h3>Mise en ligne</h3><p>Je publie le site, je vous forme à sa gestion et je reste disponible le premier mois pour les retouches.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__grid">
+      <div>
+        <p class="eyebrow mono">Contact</p>
+        <h2 id="contact-title">Un projet en tête ?</h2>
+        <p class="contact__lead">Décrivez-le en quelques lignes. Je réponds sous 24 heures avec mes questions ou une première estimation.</p>
+      </div>
+      <div class="contact__card">
+        <p class="mono contact__label">E-mail</p>
+        <p class="contact__email" id="email" data-email>ahmedbenhamda10@gmail.com</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" id="email-link" href="mailto:ahmedbenhamda10@gmail.com">Écrire un e-mail</a>
+          <button class="btn btn--ghost" type="button" id="copy-email">Copier l’adresse</button>
+        </div>
+        <p class="contact__status" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>© <span id="year">2026</span> Ahmed Ben Hamda · Développeur web et mobile freelance</p>
+    <p class="mono">Fait main · HTML, CSS, JavaScript</p>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Captures d’écran">
+  <div class="viewer__inner">
+    <div class="viewer__top">
+      <p class="viewer__caption" id="viewer-caption"></p>
+      <button class="viewer__close" type="button" id="viewer-close" aria-label="Fermer">✕</button>
+    </div>
+    <div class="viewer__stage">
+      <button class="viewer__nav" type="button" id="viewer-prev" aria-label="Capture précédente">←</button>
+      <img id="viewer-img" alt="">
+      <button class="viewer__nav" type="button" id="viewer-next" aria-label="Capture suivante">→</button>
+    </div>
+    <p class="viewer__count mono" id="viewer-count"></p>
+  </div>
+</dialog>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
